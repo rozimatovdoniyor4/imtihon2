@@ -1,0 +1,400 @@
+*{
+
+padding: 0;
+margin: 0;
+
+}
+
+body{
+
+    background-color: rgba(39, 38, 38, 0.352);
+}
+
+.asosiy1{
+
+    width: 1200px;
+    height: 700px;
+    border: 3px solid firebrick;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    background-color: aqua;
+    margin: 30px auto;
+
+}
+
+.blok1{
+
+width: 500px;
+height: 300px;
+background-image: url("./10.jpg");
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+
+.blok2{
+
+width: 500px;
+height: 300px;
+background: url("./7.jpg") no-repeat center center / cover ;
+}
+
+.asosiy2{
+
+    width: 1200px;
+    height: 700px;
+    border: 3px solid firebrick;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    background-color: aqua;
+    margin: 30px auto;
+
+}
+
+.blok3{
+
+width: 700px;
+height: 500px;
+background-image: linear-gradient(to right top, blue, rgb(4, 40, 244), rgb(218, 94, 85), rgb(250, 3, 3), rgb(102, 10, 10));
+
+}
+
+.asosiy3{
+
+    width: 1200px;
+    height: 700px;
+    border: 3px solid firebrick;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    background-color: aqua;
+    margin: 30px auto;
+
+}
+
+.blok4{
+
+   width: 700px;
+    height: 500px;
+    background-image: radial-gradient(circle, black, rgb(163, 27, 27), rgb(135, 6, 6), black);
+    border-radius: 50%;
+}
+
+.asosiy4{
+
+
+    width: 1200px;
+    height: 700px;
+    border: 3px solid firebrick;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+   
+    background-color: aqua;
+    margin: 30px auto;
+
+}
+
+.blok5{
+
+    width: 500px;
+    height: 400px;
+    background-color: lime;
+    border: 3px solid red;
+}
+
+.asosiy5{
+
+    width: 1200px;
+    height: 700px;
+    border: 3px solid firebrick;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    
+    background-color: aqua;
+    margin: 30px auto; 
+
+
+}
+
+.blok6{
+
+    width: 400px;
+    height: 300px;
+    background-color: lime;
+    border: 3px solid red;
+
+}
+
+.asosiy6{
+
+
+    width: 1200px;
+    height: 700px;
+    border: 3px solid firebrick;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+   
+    background-color: aqua;
+    margin: 30px auto;
+
+}
+
+.blok7{
+
+   
+    width: 200px;
+    height: 200px;
+    background-color: lime;
+    border: 3px solid red; 
+}
+
+
+.asosiy7{
+
+
+    width: 1200px;
+    height: 700px;
+    border: 3px solid firebrick;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    background-color: aqua;
+    margin: 30px auto;
+
+}
+
+.blok8{
+
+   
+    width: 300px;
+    height: 300px;
+    background-color: lime;
+    border: 3px solid red; 
+}
+
+.asosiy8{
+
+
+    width: 1200px;
+    height: 700px;
+    border: 3px solid firebrick;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    margin: 30px auto;
+
+}
+
+h1{
+
+   text-transform: uppercase;
+   color: deeppink;
+
+   font-size: 50px;
+  
+}
+
+.asosiy9{
+
+
+    width: 1200px;
+    height: 700px;
+    border: 3px solid firebrick;
+    background-color: aqua;
+    margin: 30px auto;
+
+}
+
+.menu{
+
+height: 100px;
+background-color: rgba(0, 0, 0, 0.427);
+display: flex;
+flex-direction: row;
+justify-content: center;
+gap: 50px;
+}
+
+.menu a{
+
+
+color: deeppink;
+font-size: 40px;
+text-decoration: none;
+line-height: 100px;
+
+
+}
+
+a:hover{
+
+color: yellow;
+font-size: 40px;
+text-decoration: none;
+line-height: 100px;
+
+}
+
+.asosiy10{
+
+
+    width: 1200px;
+    height: 700px;
+    border: 3px solid firebrick;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    margin: 30px auto;
+
+}
+
+
+.b1{
+
+width: 250px;
+height: 50px;
+color: deeppink;
+background-color: lightblue;
+border-radius: 20px;
+font-size: 30px;
+}
+
+.b1:hover{
+
+width: 250px;
+height: 50px;
+color: white;
+background-color: rgb(125, 10, 10);
+
+}
+
+.b1:focus{
+
+width: 250px;
+height: 50px;
+color: white;
+background-color: rgb(0, 51, 161);
+
+}
+
+
+.asosiy11{
+
+
+    width: 1200px;
+    height: 700px;
+    border: 3px solid firebrick;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    margin: 30px auto;
+
+}
+
+.blok11{
+
+     width: 300px;
+    height: 300px;
+    background-color: lime;
+    border: 3px solid red;  
+}
+
+.asosiy12{
+
+
+    width: 1200px;
+    height: 700px;
+    border: 3px solid firebrick;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    margin: 30px auto;
+
+}
+.asosiy13{
+
+
+    width: 1200px;
+    height: 700px;
+    border: 3px solid firebrick;
+    background-color: aqua;
+    margin: 30px auto;
+
+}
+
+.reklama1{
+
+width: 400px;
+height: 250px;
+position: fixed;
+left: 0px;
+top: 60px;
+}
+
+.reklama2{
+
+width: 300px;
+height: 250px;
+top: 800px;
+left: 2000px;
+position: fixed;
+}
+
+.b2{
+
+width: 30px;
+height: 40px;
+position: fixed;
+left: 0px;
+top: 35px;
+font-size: 20px; 
+}
+
+
+.b3{
+
+width: 30px;
+height: 40px;
+position: fixed;
+top: 802px;
+left: 2270px;
+font-size: 20px;
+}
+
+.reklama3{
+
+width: 1000px;
+height: 400px;
+margin-top: 100px;
+}
+
+h4{
+    
+    color: deeppink;
+    font-size: 70px;
+    margin-top: 20px;
+}
+
